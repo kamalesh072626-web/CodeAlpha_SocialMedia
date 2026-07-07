@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Feed - Social Network</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h2>CodeAlpha Social</h2>
+        <div class="nav-user">
+            <span id="welcome-message">Loading...</span>
+            <button id="logout-btn" class="btn-small">Logout</button>
+        </div>
+    </nav>
+
+    <main class="feed-container">
+        
+        <div class="create-post-box">
+            <textarea id="post-content" placeholder="What's on your mind?"></textarea>
+            <button id="post-btn" class="btn">Post</button>
+        </div>
+
+        <div id="posts-list">
+            <p style="text-align: center; color: #666; margin-top: 20px;">Loading feed...</p>
+        </div>
+
+    </main>
+
+    <script src="js/feed.js"></script>
+</body>
+</html>
